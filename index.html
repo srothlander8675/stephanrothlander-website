@@ -44,7 +44,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(13,19,25,.9);backdr
 .tabs::-webkit-scrollbar{display:none}
 .tab{appearance:none;background:none;border:none;border-bottom:2px solid transparent;color:var(--muted);font:inherit;font-size:1rem;font-weight:600;cursor:pointer;padding:6px 2px;white-space:nowrap}
 .tab:hover{color:var(--ink)}
-.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--bronze)}
+.tab[aria-selected="true"]{color:var(--bronze);border-bottom-color:var(--bronze)}
 .page{display:none}
 .page.active{display:block}
 main{padding:34px 0 10px}
@@ -134,6 +134,14 @@ footer a{color:var(--bronze2);text-decoration:none;font-weight:600}
   .film .txt{padding:28px}
   .inspiration{padding:32px 26px}
   .tabs{gap:22px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .tabs{gap:10px;justify-content:space-between}
+  .tab{font-size:.78rem;padding:6px 0}
+}
+@media (max-width:380px){
+  .tab{font-size:.72rem}
 }
 </style>
 <noscript><style>.page{display:block}.tabs{display:none}</style></noscript>
